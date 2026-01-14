@@ -29,6 +29,15 @@ function getTranslations(langCode) {
             ["No notes in data.", "Aucune note trouvée."]
         ];
     }
+        if (langCode == "es-la") { // thank you Anjo for translation!
+        return [
+            [SCRIPT_TITLE, "Pegar commonnote (a la posición relativo de grupo)"],
+            ["Cannot parse JSON.", "No puede leer de JSON."],
+            ["Invalid data.", "Datos inválidos."],
+            ["Invalid identifier.", "identificador inválido."],
+            ["No notes in data.", "Nigunos notes en datos."]
+        ];
+    }
     return [];
 }
 

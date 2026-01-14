@@ -23,6 +23,12 @@ function getTranslations(langCode) {
             ["No content is selected.", "Aucun contenu sélectionné."]
         ];
     }
+    if (langCode == "es-la") { // thank you Anjo for translation!
+        return [
+            [SCRIPT_TITLE, "Copiar commonnote"],
+            ["No content is selected.", "Niguno contenido seleccionó."]
+        ];
+    }
     return [];
 }
 
